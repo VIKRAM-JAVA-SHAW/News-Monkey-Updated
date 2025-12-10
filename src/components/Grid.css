@@ -1,0 +1,12 @@
+.box2
+{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(7,1fr);
+    column-gap: 10px;
+    row-gap: 10px;
+    margin: 15px 15px;
+}
+.card{
+    background-color: aquamarine;
+}

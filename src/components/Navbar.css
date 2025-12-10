@@ -1,0 +1,13 @@
+.box
+{
+    height: 20vh;
+    width: 100vw;
+    background-color: rgb(126, 18, 18);
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: end;
+    color: white;
+    column-gap: 90px;
+    font-weight:bolder;
+}
